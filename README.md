@@ -19,32 +19,43 @@
 </div>
 
 <div align="start">
-  
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=43F70E&repeat=false&width=435&lines=Data+Analytics+Platform)](https://git.io/typing-svg)
-  <p>I'm using Python and R language to make dataframe and data visualization.</p>
-  <p><strong>I love working with:</strong></p>
-  
-  [![My Skills](https://skillicons.dev/icons?i=r,python)](https://skillicons.dev)
+
+https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FF0000&repeat=false&width=650&lines=n8n+Digital+Solutions+%26+Automation](https://git.io/typing-svg)
+
+<p>
+I'm currently working with n8n, focusing on workflow automation,
+API integrations, technical support, and enterprise digital solutions.
+I'm also exploring AI-powered automation, MCP, and Microsoft Graph API.
+</p>
+
+<p><strong>I love working with:</strong></p>
+
+<img src="https://skillicons.dev/icons?i=python,js,git,github,azure" />
+
 </div>
 
 <table>
 <tr>
 <td width="70%">
 
-  <h2>🔭 I'm Working on </h2>
-    <p>• Projects from Posit Workbench and Positron.</p>
-    <p>• DataFrame concepts and manipulation.</p>
-    <p>• Databricks platform.</p>
-    <p>• How to use DataBot to facilitate data analysis and workflows.</p>
+<h2>🔭 I'm Working On</h2>
 
-  </td>
+<p>• n8n workflow automation and integrations.</p>
+
+<p>• REST APIs, Microsoft Graph API, and OAuth2 authentication.</p>
+
+<p>• AI-powered automation using MCP and enterprise AI services.</p>
+
+<p>• Technical support and troubleshooting for automation workflows.</p>
+
+<p>• Creating technical documentation and exploring digital solutions.</p>
+
+</td>
 
 <td width="30%" align="center">
-    <img width=38% 
-      src="https://media.trustradius.com/product-logos/DS/Wj/HDBAVEI8SFZ8.PNG">
-    <img width=38%
-      src="https://drmowinckels.io/blog/2024/positron/images/positron-logo.png">
-    
+
+<img src="https://cdn.simpleicons.org/n8n/EA4B71" width="90" alt="n8n Logo"/>
+
 </td>
 </tr>
 </table>
