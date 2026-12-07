@@ -20,7 +20,9 @@
 
 <div align="start">
 
-https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FF0000&repeat=false&width=650&lines=n8n+Digital+Solutions+%26+Automation](https://git.io/typing-svg)
+<br>
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=DA2424&width=435&lines=N8N+Digital+Solutions+%26+Automations)](https://git.io/typing-svg)
 
 <p>
 I'm currently working with n8n, focusing on workflow automation,
